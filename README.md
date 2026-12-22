@@ -2,7 +2,7 @@
 
 An MCP (Model Context Protocol) server for read-only monitoring and controlled configuration of network devices, built with the official Python MCP SDK and Netmiko. Devices from different vendors are normalized into a single structured JSON schema so LLMs receive clean data instead of raw CLI noise.
 
-<!-- mcp-name: io.github.stephenjiang/network-ops-mcp -->
+<!-- mcp-name: io.github.stephen-jx/network-ops-mcp -->
 
 ## Supported devices
 

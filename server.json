@@ -1,11 +1,11 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.stephenjiang/network-ops-mcp",
+  "name": "io.github.stephen-jx/network-ops-mcp",
   "title": "Network Ops MCP",
   "description": "MCP server for Huawei VRP / YunShan OS, H3C Comware, Fortinet FortiOS and Sangfor AF network device operations",
   "version": "0.1.0",
   "repository": {
-    "url": "https://github.com/stephenjiang/network-ops-mcp",
+    "url": "https://github.com/stephen-jx/network-ops-mcp",
     "source": "github"
   },
   "packages": [
