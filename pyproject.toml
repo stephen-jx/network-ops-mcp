@@ -1,0 +1,33 @@
+[project]
+name = "network-ops-mcp"
+version = "0.1.0"
+description = "MCP server for Huawei VRP / YunShan OS, H3C Comware, Fortinet FortiOS and Sangfor AF operations"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Stephen Jiang" }]
+keywords = ["mcp", "network-ops", "huawei", "vrp", "yunshan", "h3c", "comware", "fortinet", "sangfor"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Networking",
+]
+dependencies = [
+    "mcp>=1.20",
+    "netmiko>=4.5",
+]
+
+[project.scripts]
+network-ops-mcp = "network_ops_mcp.server:main"
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/network_ops_mcp"]

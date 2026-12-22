@@ -1,0 +1,73 @@
+{
+  "_comment": "支持华为 VRP / 华为 YunShan OS（云杉）/ 华三 Comware / 飞塔 FortiOS / 深信服 AF。复制为 devices.json 并填写真实设备；密码请用 ${ENV_VAR} 引用环境变量。device_type 仅支持：huawei_vrp、huawei_yunshan、hp_comware、fortinet、sangfor_af。YunShan OS 通过 display version 回显区分（Huawei YunShan OS），配置下发采用两阶段 commit 自动提交；深信服 AF 新架构 SSH 端口通常为 22345，且需管理员开启命令行权限；Web 控制台二次鉴权可配置 login_user。",
+  "devices": [
+    {
+      "name": "core-sw01",
+      "host": "10.0.0.2",
+      "port": 22,
+      "device_type": "huawei_vrp",
+      "vendor": "huawei",
+      "site": "总部机房",
+      "model": "S5720-36C-EI-AC",
+      "username": "${NET_DEV_USER}",
+      "password": "${NET_DEV_PASS}",
+      "secret": "${NET_DEV_ENABLE_PASS}",
+      "timeout": 20,
+      "tags": ["core", "switch"]
+    },
+    {
+      "name": "core-sw03",
+      "host": "10.0.0.4",
+      "port": 22,
+      "device_type": "huawei_yunshan",
+      "vendor": "huawei",
+      "site": "总部机房",
+      "model": "S5700-28P-LI-AC",
+      "username": "${NET_DEV_USER}",
+      "password": "${NET_DEV_PASS}",
+      "secret": "${NET_DEV_ENABLE_PASS}",
+      "timeout": 20,
+      "tags": ["core", "switch", "yunshan"]
+    },
+    {
+      "name": "acc-sw02",
+      "host": "10.0.0.3",
+      "port": 22,
+      "device_type": "hp_comware",
+      "vendor": "h3c",
+      "site": "3F 弱电间",
+      "model": "S5130S-28P-EI",
+      "username": "${NET_DEV_USER}",
+      "password": "${NET_DEV_PASS}",
+      "timeout": 20,
+      "tags": ["access", "switch"]
+    },
+    {
+      "name": "fw-forti01",
+      "host": "10.0.0.1",
+      "port": 22,
+      "device_type": "fortinet",
+      "vendor": "fortinet",
+      "site": "总部机房",
+      "model": "FortiGate-60F",
+      "username": "${NET_DEV_USER}",
+      "password": "${NET_DEV_PASS}",
+      "timeout": 20,
+      "tags": ["firewall", "edge"]
+    },
+    {
+      "name": "fw-sangfor01",
+      "host": "10.0.0.254",
+      "port": 22345,
+      "device_type": "sangfor_af",
+      "vendor": "sangfor",
+      "site": "总部机房",
+      "model": "AF-1000-FH1800A",
+      "username": "${NET_DEV_USER}",
+      "password": "${NET_DEV_PASS}",
+      "login_user": "",
+      "timeout": 20,
+      "tags": ["firewall", "edge"]
+    }
+  ]
+}

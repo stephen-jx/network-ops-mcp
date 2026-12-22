@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "network-ops": {
+      "command": "network-ops-mcp",
+      "env": {
+        "NETWORK_OPS_MOCK": "true",
+        "NETWORK_OPS_ALLOW_WRITE": "false"
+      }
+    }
+  }
+}
